@@ -1,4 +1,4 @@
-Welcome to Data Negotiation World
+# Welcome to Data Negotiation World
     
     Imagine you are in a world where everything functions by way of
     communication or negotiation between two parties -- we can call
